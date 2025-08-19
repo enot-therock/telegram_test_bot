@@ -1,0 +1,7 @@
+databaseChangeLog:
+  - include:
+      file: liquibase/changes/changeSet.yml
+  - include:
+      file: liquibase/changes/changeSet2.yml
+  - include:
+      file: liquibase/changes/changeSet3.yml

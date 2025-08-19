@@ -1,0 +1,8 @@
+databaseChangeLog:
+  - changeSet:
+      id: 19-08-2025-03
+      author: enot
+      changes:
+        - dropColumn:
+            tableName: notification_task
+            columnName: created_at
